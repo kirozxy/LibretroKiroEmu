@@ -42,7 +42,7 @@ Then, add the dependency to your application's `build.gradle`:
 
 ```kotlin
 dependencies {
-    implementation("com.github.kirozxy:LibretroKiroEmu:1.0.0")
+    implementation("com.github.kirozxy:LibretroKiroEmu:1.0.1")
 }
 ```
 

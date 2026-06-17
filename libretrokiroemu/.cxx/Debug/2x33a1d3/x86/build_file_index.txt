@@ -1,2 +1,0 @@
-/Users/kirozxy/Documents/Kiro/For_Kiro/Project/kiroEmu/LibretroDroid-temp/libretrokiroemu/src/main/cpp/CMakeLists.txt
-/Users/kirozxy/Documents/Kiro/For_Kiro/Project/kiroEmu/LibretroDroid-temp/libretrokiroemu/src/main/cpp/oboe/CMakeLists.txt

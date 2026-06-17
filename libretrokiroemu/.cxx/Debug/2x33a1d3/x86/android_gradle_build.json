@@ -1,0 +1,47 @@
+{
+  "buildFiles": [
+    "/Users/kirozxy/Documents/Kiro/For_Kiro/Project/kiroEmu/LibretroDroid-temp/libretrokiroemu/src/main/cpp/CMakeLists.txt",
+    "/Users/kirozxy/Documents/Kiro/For_Kiro/Project/kiroEmu/LibretroDroid-temp/libretrokiroemu/src/main/cpp/oboe/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/kirozxy/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/kirozxy/Documents/Kiro/For_Kiro/Project/kiroEmu/LibretroDroid-temp/libretrokiroemu/.cxx/Debug/2x33a1d3/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/kirozxy/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/kirozxy/Documents/Kiro/For_Kiro/Project/kiroEmu/LibretroDroid-temp/libretrokiroemu/.cxx/Debug/2x33a1d3/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "libretrokiroemu::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "libretrokiroemu",
+      "output": "/Users/kirozxy/Documents/Kiro/For_Kiro/Project/kiroEmu/LibretroDroid-temp/libretrokiroemu/build/intermediates/cxx/Debug/2x33a1d3/obj/x86/liblibretrokiroemu.so",
+      "runtimeFiles": []
+    },
+    "oboe::@0db0cf03f2959f768628": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "oboe",
+      "output": "/Users/kirozxy/Documents/Kiro/For_Kiro/Project/kiroEmu/LibretroDroid-temp/libretrokiroemu/.cxx/Debug/2x33a1d3/x86/oboe/liboboe.a"
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/Users/kirozxy/Library/Android/sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/Users/kirozxy/Library/Android/sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [
+    "c"
+  ],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

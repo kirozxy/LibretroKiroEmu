@@ -1,0 +1,7 @@
+[submodule "libretrokiroemu/src/main/cpp/oboe"]
+	path = libretrokiroemu/src/main/cpp/oboe
+	url = https://github.com/google/oboe
+	branch = 1.5-stable
+[submodule "libretrokiroemu/src/main/cpp/libretro/libretro-common"]
+	path = libretrokiroemu/src/main/cpp/libretro/libretro-common
+	url = https://github.com/libretro/libretro-common/
